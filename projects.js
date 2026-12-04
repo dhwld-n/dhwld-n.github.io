@@ -148,7 +148,7 @@ window.PROJECTS = (function () {
           "Token-saving structure — since a subagent resends its base context (about 20,000 tokens) on every tool call, the design cuts the number of agents and tool round trips. One agent picks the palette, fonts and motion in a single pass, and agents read short summaries from the library instead of whole files. Review reads audit.js numbers first and limits screenshots to three; agents run on Sonnet by default, with Opus only for the last round in the \"thorough\" mode."
         ),
       ],
-      stack: ["Claude Code Plugin", "Agent Skills", "Subagents", L("프롬프트 설계", "Prompt design")],
+      stack: ["Claude Code Plugin", "Agent Skills", "Subagents", L("프롬프트 엔지니어링", "Prompt Engineering"), L("컨텍스트 엔지니어링", "Context Engineering")],
       links: [
         { label: "GitHub Repository", href: "https://github.com/dhwld-n/webcraft", primary: true },
       ],
