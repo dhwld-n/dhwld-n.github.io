@@ -461,6 +461,7 @@ window.PROJECTS = (function () {
         L("SNS 콘텐츠 제작", "SNS content creation"),
         L("홍보 마케팅", "Marketing & promotion"),
         L("공학 · 기술 행사", "Engineering events"),
+        L("공공기관 서포터즈", "Public agency supporters"),
       ],
       links: [
         { label: L("▶ 홍보 포스팅 보기", "▶ Read the promo post"), href: "https://blog.naver.com/dhwldn06/224463598085", primary: true },
