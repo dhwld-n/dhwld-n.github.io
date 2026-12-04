@@ -106,6 +106,13 @@ window.PROJECTS = (function () {
           L("형태", "Format"),
           L("Claude Code 플러그인 (스킬 + 서브에이전트)", "Claude Code plugin (skill + subagents)"),
         ],
+        [
+          L("결과 및 성과", "Outcome"),
+          L(
+            "Agensi.io로부터 먼저 입점 제안을 받아, 해당 사 AI 스킬 마켓 출시 예정",
+            "Agensi.io reached out first with a listing offer; launching on their AI skill marketplace"
+          ),
+        ],
       ],
       overview: L(
         "디자인이나 애니메이션 효과를 제대로 얻으려면 꽤 자세한 프롬프트를 써야 한다는 점이 아쉬워 만든 Claude Code 플러그인입니다. 처음부터 프롬프트를 공들여 쓰지 않아도 짧은 요청만으로 시드 결과물을 먼저 만들어 주고, 사용자는 그것을 보면서 원하는 부분만 고치면 됩니다. 스타일 카드 · 레퍼런스 느낌 노트 · 모션 레시피에서 재료를 고르고, 만든 페이지를 검수 에이전트들이 채점해 고치는 흐름으로 시드의 완성도를 끌어올립니다. 웹사이트를 새로 디자인하거나 전체를 다시 디자인할 때 쓰며, 버튼 색이나 오타 같은 작은 수정에는 쓰지 않도록 범위를 좁혔습니다.",
