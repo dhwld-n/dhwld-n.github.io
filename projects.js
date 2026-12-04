@@ -143,6 +143,10 @@ window.PROJECTS = (function () {
           "레퍼런스 라이브러리 — 실제 사이트 30곳(Lando Norris, A24, Arc, Zed, 서울디자인페스티벌 등)을 브라우저에서 재어 글자 크기 · 간격 · 모션 수치를 느낌 노트로 정리. 그중 컴포넌트 라이브러리 6곳은 originkit 805개, componentry 54개처럼 디자인을 수십~수백 개씩 담고 있어, 둘러보며 80여 개를 기록하고 12개는 바로 쓸 수 있는 모션 레시피로 새로 만듦. 스타일 카드 24종 · 모션 레시피 32종과 함께 재료로 씀. 코드 · 이미지 · 문구는 가져오지 않음.",
           "Reference library — 30 real sites (Lando Norris, A24, Arc, Zed, Seoul Design Festival and more) measured in a browser into feel notes on type sizes, spacing and motion values. Six of them are component libraries holding dozens to hundreds of designs each (805 in originkit, 54 in componentry); about 80 of those are recorded, and 12 were rewritten from scratch as ready-to-use motion recipes. All of it is used as material alongside 24 style cards and 32 motion recipes. No code, images or copy are taken."
         ),
+        L(
+          "토큰 절약 구조 — 서브에이전트는 도구를 쓸 때마다 기본 맥락(약 2만 토큰)을 다시 보낸다는 점에 맞춰 에이전트 수와 도구 왕복을 줄이도록 설계. 팔레트 · 글꼴 · 모션은 에이전트 하나가 한 번에 고르고, 라이브러리 파일은 통째로 읽지 않고 짧은 요약 출력만 보게 함. 검수는 audit.js 수치를 먼저 보고 스크린샷은 세 장으로 제한, 에이전트는 Sonnet을 기본으로 쓰고 \"꼼꼼하게\" 모드에서만 마지막 회차를 Opus로 띄움.",
+          "Token-saving structure — since a subagent resends its base context (about 20,000 tokens) on every tool call, the design cuts the number of agents and tool round trips. One agent picks the palette, fonts and motion in a single pass, and agents read short summaries from the library instead of whole files. Review reads audit.js numbers first and limits screenshots to three; agents run on Sonnet by default, with Opus only for the last round in the \"thorough\" mode."
+        ),
       ],
       stack: ["Claude Code Plugin", "Agent Skills", "Subagents", L("프롬프트 설계", "Prompt design")],
       links: [
