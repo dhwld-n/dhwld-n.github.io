@@ -377,7 +377,7 @@ window.PROJECTS = (function () {
         "[Busan Digital Asset Exchange] Student Supporters · BEYOND BUSAN, Cohort 3"
       ),
       meta: [
-        [L("활동 기간", "Period"), L("2026.03.22 ~ 진행 중", "Mar 22, 2026 – present")],
+        [L("활동 기간", "Period"), L("2026.03.22 ~ 2026.12.05", "Mar 22 – Dec 5, 2026")],
         [L("주관", "Host"), L("부산디지털자산거래소 (Bdan)", "Busan Digital Asset Exchange (Bdan)")],
         [L("인원 구성", "Team"), L("6명 (부딪 7조)", "6 members (Team 7)")],
         [
