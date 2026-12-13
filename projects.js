@@ -387,6 +387,7 @@ window.PROJECTS = (function () {
             "Deputy team lead — content planning docs and team operations, research & analysis"
           ),
         ],
+        [L("결과 및 성과", "Outcome"), L("수료", "Completed")],
       ],
       overviewLabel: L("활동 개요", "Overview"),
       overview: L(
