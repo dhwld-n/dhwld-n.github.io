@@ -391,8 +391,8 @@ window.PROJECTS = (function () {
       ],
       overviewLabel: L("활동 개요", "Overview"),
       overview: L(
-        "부산을 블록체인 · AI · 디지털 금융 허브 도시로 성장시키는 것을 목표로 하는 부산디지털자산거래소(Bdan) 공식 대학생 서포터즈입니다. 디지털 자산 산업에 대한 대중 인식을 높이고, 비단앱 · 디지털 월렛(비단주머니) 등 Bdan 서비스를 온 · 오프라인으로 홍보하며, 블록체인 · 디지털 자산 관련 학습과 지역사회 캠페인에 참여합니다.",
-        "The official student supporters of the Busan Digital Asset Exchange (Bdan), which aims to grow Busan into a blockchain / AI / digital-finance hub. We raise public awareness of the digital-asset industry, promote Bdan services such as the Bdan app and digital wallet (Bdan Pocket) online and offline, and take part in blockchain / digital-asset learning and community campaigns."
+        "부산을 블록체인 · AI · 디지털 금융 허브 도시로 성장시키는 것을 목표로 하는 부산디지털자산거래소(Bdan) 공식 대학생 서포터즈로 활동했습니다. 디지털 자산 산업에 대한 대중 인식을 높이고, 비단앱 · 디지털 월렛(비단주머니) 등 Bdan 서비스를 온 · 오프라인으로 홍보했으며, 블록체인 · 디지털 자산 관련 학습과 지역사회 캠페인에 참여했습니다.",
+        "I served with the official student supporters of the Busan Digital Asset Exchange (Bdan), which aims to grow Busan into a blockchain / AI / digital-finance hub. We raised public awareness of the digital-asset industry, promoted Bdan services such as the Bdan app and digital wallet (Bdan Pocket) online and offline, and took part in blockchain / digital-asset learning and community campaigns."
       ),
       workLabel: L("주요 활동", "Key activities"),
       work: [
