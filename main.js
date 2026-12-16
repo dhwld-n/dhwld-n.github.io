@@ -107,7 +107,7 @@ if (window.PROJECTS) {
   const ko = (v) => (v && typeof v === 'object' && 'ko' in v ? v.ko : v);
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
   const render = (p) => {
-    const meta = p.meta.map(([k, v]) => `<div><dt>${esc(ko(k))}</dt><dd>${esc(ko(v))}</dd></div>`).join('');
+    const meta = p.meta.map(([k, v, link]) => `<div><dt>${esc(ko(k))}</dt><dd>${esc(ko(v))}${link ? ` <a href="${esc(link.href)}" target="_blank" rel="noopener">${esc(ko(link.label))}</a>` : ''}</dd></div>`).join('');
     const items = (list) => (list || []).map((w) => {
       const obj = w && typeof w === 'object' && 'text' in w;
       const fig = (obj ? [].concat(w.figure || []) : []).map((f) => {

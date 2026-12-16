@@ -451,7 +451,7 @@ window.PROJECTS = (function () {
           ),
         ],
         [L("분야", "Field"), L("서포터즈 · 콘텐츠 마케팅", "Supporters · content marketing")],
-        [L("결과 및 성과", "Outcome"), L("수료", "Completed")],
+        [L("결과 및 성과", "Outcome"), L("수료", "Completed"), { label: L("수료증 보기", "View certificate"), href: "e2-mate-certificate.webp" }],
       ],
       overviewLabel: L("활동 개요", "Overview"),
       overview: L(
@@ -468,14 +468,6 @@ window.PROJECTS = (function () {
           "공학페스티벌 현장 방문 + 후기 콘텐츠 업로드 (1회) — 11월 19일(목) 11:00 ~ 16:00, 서울 SETEC.",
           "On-site visit + review content (1 post) — Nov 19 (Thu), 11:00–16:00, SETEC, Seoul."
         ),
-        {
-          text: L("수료증 — 한국산업기술진흥원(KIAT), 2026.12.01", "Certificate of completion — KIAT, Dec 1, 2026"),
-          figure: {
-            src: "e2-mate-certificate.webp",
-            phone: true,
-            caption: L("2026 공학페스티벌 서포터즈 E2메이트 수료증", "2026 Engineering Festival Supporters E2 Mate certificate of completion"),
-          },
-        },
       ],
       stackLabel: L("키워드", "Keywords"),
       stack: [
@@ -486,7 +478,6 @@ window.PROJECTS = (function () {
       ],
       links: [
         { label: L("▶ 홍보 포스팅 보기", "▶ Read the promo post"), href: "https://blog.naver.com/dhwldn06/224463598085", primary: true },
-        { label: L("수료증 크게 보기", "View certificate"), href: "e2-mate-certificate.webp" },
       ],
     },
   };

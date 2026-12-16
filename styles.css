@@ -236,6 +236,7 @@ html:has(.modal[open]) { overflow: hidden; }
 .modal-meta div { display: grid; grid-template-columns: 88px 1fr; gap: 12px; font-size: 15px; }
 .modal-meta dt { color: var(--muted); font-weight: 700; }
 .modal-meta dd { margin: 0; }
+.modal-meta a { margin-left: 6px; color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
 .modal h4 { margin: 28px 0 10px; font-size: 17px; color: var(--accent); }
 .modal-body > p { margin: 0; color: var(--muted); font-size: 15px; }
 .modal-list { display: grid; gap: 10px; margin: 0; padding-left: 1.2em; color: var(--muted); font-size: 15px; }
