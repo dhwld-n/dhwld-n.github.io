@@ -109,8 +109,8 @@ window.PROJECTS = (function () {
         [
           L("결과 및 성과", "Outcome"),
           L(
-            "공개 후 AI 에이전트 스킬 마켓 Agensi.io(월 방문자 15만+)로부터 먼저 입점 제안을 받아 출시 — 누적 사용 2회 (2026.12.27 기준)",
-            "After release, Agensi.io, an AI agent skill marketplace (150,000+ monthly visitors), reached out first with a listing offer; now live there with 2 uses to date (as of Dec 27, 2026)"
+            "공개 후 AI 에이전트 스킬 마켓 Agensi.io(월 방문자 15만+)로부터 먼저 입점 제안을 받아 2026.12.27 출시 — 누적 사용 2회 (출시 당일 기준)",
+            "After release, Agensi.io, an AI agent skill marketplace (150,000+ monthly visitors), reached out first with a listing offer; launched there on Dec 27, 2026, with 2 uses as of launch day"
           ),
         ],
       ],
