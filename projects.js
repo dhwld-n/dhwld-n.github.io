@@ -109,8 +109,8 @@ window.PROJECTS = (function () {
         [
           L("결과 및 성과", "Outcome"),
           L(
-            "공개 후 AI 에이전트 스킬 마켓 Agensi.io(월 방문자 15만+)로부터 먼저 입점 제안을 받음 — 스킬 단위로 재구성해 출시 준비 중",
-            "After release, Agensi.io, an AI agent skill marketplace (150,000+ monthly visitors), reached out first with a listing offer — now repackaging it as individual skills for launch"
+            "공개 후 AI 에이전트 스킬 마켓 Agensi.io(월 방문자 15만+)로부터 먼저 입점 제안을 받아 출시 — 누적 사용 2회 (2026.12.27 기준)",
+            "After release, Agensi.io, an AI agent skill marketplace (150,000+ monthly visitors), reached out first with a listing offer; now live there with 2 uses to date (as of Dec 27, 2026)"
           ),
         ],
       ],
@@ -151,6 +151,7 @@ window.PROJECTS = (function () {
       stack: ["Claude Code Plugin", "Agent Skills", "Subagents", L("프롬프트 엔지니어링", "Prompt Engineering"), L("컨텍스트 엔지니어링", "Context Engineering")],
       links: [
         { label: "GitHub Repository", href: "https://github.com/dhwld-n/webcraft", primary: true },
+        { label: "Agensi.io", href: "https://www.agensi.io/skills/webcraft-website-landing-page-designer" },
       ],
     },
 
